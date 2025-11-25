@@ -1,0 +1,7 @@
+keycloak:
+  token-uri: http://0.0.0.0:8080/realms/test-realm/protocol/openid-connect/token
+  client-id: asda_client
+  client-secret: '74y47eEuE86N9LsBrI6LlANVjSRoBxw4+'   # note the quotes, for safety
+  client-secret-plus: '74y47eEuE86N9LsBrI6LlANVjSRoBxw4%2B'   # note the quotes, for safety
+  client-secret-special: 'jVLxQGEMwcFihkelToN3CgMkfVHjVPVR%3D%26%25%2B%3A%2F%3F%23%7B%7D%3C%3E'   # note the quotes, for safety
+
